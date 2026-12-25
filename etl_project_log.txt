@@ -1,0 +1,8 @@
+2026-08-28 00:28:48,308 - INFO - Preliminaries complete. Initiating ETL process
+2026-08-28 00:29:28,987 - INFO - Data extraction complete. Initiating Transformation process
+2026-08-28 00:30:16,345 - INFO - Data transformation complete. Initiating Loading process
+2026-08-28 00:31:12,068 - INFO - Data saved to CSV file
+2026-08-28 00:31:12,070 - INFO - SQL Connection initiated
+2026-08-28 00:31:12,101 - INFO - Data loaded to Database as a table, Executing queries
+2026-08-28 00:33:36,754 - INFO - Process Complete
+2026-08-28 00:33:36,754 - INFO - Server Connection closed
