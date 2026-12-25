@@ -1,7 +1,3 @@
-# Global-banks-etl-pipeline
-End-to-end Python ETL pipeline that scrapes global bank market capitalization data, converts currencies (USD, GBP, EUR, INR), and loads it into CSV and SQLite with logging and SQL queries.
-
-
 # Largest Global Banks — ETL Pipeline
 
 An end-to-end **Extract, Transform, Load (ETL)** pipeline built in Python that scrapes market capitalization data for the world's largest banks, converts valuations into multiple currencies, exports the results to CSV and SQLite, logs execution progress, and runs analytical SQL queries.
@@ -26,5 +22,5 @@ The pipeline automates the following workflow:
 
 ## Tech Stack
 
-* **Python** (`pandas`, `requests`, `beautifulsoup4`, `sqlite3`, `datetime`)[cite: 2]
-* **SQLite** for local relational storage and SQL querying[cite: 1, 2]
+* **Python** (`pandas`, `requests`, `beautifulsoup4`, `sqlite3`, `datetime`).
+* **SQLite** for local relational storage and SQL querying.
